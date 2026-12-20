@@ -5,9 +5,9 @@ use food_to_table;
 insert into farms
 	(farm_name, contact_name, city, state, phone)
 values
-	('Old McDonalds', 'Mac Donald', 'Boise', 'ID', '208-123-4567'),
+	('Old McDonald's, 'Mac Donald', 'Boise', 'ID', '208-123-4567'),
     ('Donald Duck Farms', 'Donald Duck', 'Nampa', 'ID', '208-321-6547'),
-    ('Dasiy Ducks Place', 'Daisy Duck', 'Nampa', 'ID', '208-654-6544'),
+    ('Dasiy Duck's Place', 'Daisy Duck', 'Nampa', 'ID', '208-654-6544'),
     ('Mother Hen', 'Henny Penny', 'Melba', 'ID', '208-987-9877'),
     ('Green Acres', 'John Smith', 'Middleton', 'ID', '208-654-9877'),
     ('Meadowbrook Farms', 'John Doe', 'Nyssa', 'OR', '541-123-4561'),
@@ -20,19 +20,19 @@ insert into crop_categories
 	(category_name, description)
 values
 	('Root Vegetables', 'Vegetables grown underground'),
-    ('Leafy Greend', 'Vegetables grown for their edible leaves'),
+    ('Leafy Greens', 'Vegetables grown for their edible leaves'),
     ('Fruit', 'Fresh seasonal orchard or garden fruit'),
-    ('Frutinging Vegetables', 'Vegetables grown for their edible fruit'),
+    ('Fruiting Vegetables', 'Vegetables grown for their edible fruit'),
     ('Alliums', 'Vegetables belonging to the onion family'),
-    ('Cruciferous', 'Cool season hearty vegetables from the mustard family'),
-    ('Cullinary Herbs', 'Fresh herbs'),
-    ('Berries and Mellons', 'Sweet summer berries and vining melons');
+    ('Cruciferous', 'Cool-season hearty vegetables from the mustard family'),
+    ('Culinary Herbs', 'Fresh herbs'),
+    ('Berries and Melons', 'Sweet summer berries and vining melons');
     
 insert into crops
 	(category_id, crop_name)
 values
 	(1, 'Carrots'),
-    (1, 'Postatoes'),
+    (1, 'Potatoes'),
     (1, 'Beets'),
     (1, 'Radishes'),
     (2, 'Romaine Lettuce'),
@@ -54,15 +54,15 @@ values
     (6, 'Broccoli'),
     (6, 'Cauliflower'),
     (6, 'Green Cabbage'),
-    (6, 'Brussel Sprouts'),
+    (6, 'Brussels Sprouts'),
     (7, 'Sweet Basil'),
     (7, 'Cilantro'),
     (7, 'Thyme'),
     (7, 'Flat-leaf Parsley'),
-    (8, 'Watermellon'), 
-    (8, 'Cantelope'),
+    (8, 'Watermelon'), 
+    (8, 'Cantaloupe'),
     (8, 'Christmas Mellon'),
-    (8, 'Honey Dew'),
+    (8, 'Honeydew Mellon'),
     (8, 'Raspberries'), 
     (8, 'Strawberries'),
     (8, 'Blackberries'), 
